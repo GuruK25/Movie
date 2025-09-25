@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Form</title>
+</head>
+<body>
+<div align="center">
+    <h1>Update Movies</h1>
+    <br><br>
+
+    <form action="/update" method="post" >
+        <input type="number" name="id" th:value="${movie.id}" readonly> <br><br>
+        <input type="text" name="name" th:value="${movie.name}" placeholder="Enter movie name"><br><br>
+        <input type="text" name="description" th:value="${movie.description}" placeholder="Enter movie description"><br><br>
+        <input type="text" name="trailerLink" th:value="${movie.trailerLink}" placeholder="Trailer link"><br><br>
+        <input type="text" name="imageLink" th:value="${movie.imageLink}" placeholder="Image link"><br><br>
+
+        rating:
+        <input type="radio" name="rating" value="1">1
+        <input type="radio" name="rating" value="2">2
+        <input type="radio" name="rating" value="3">3
+        <input type="radio" name="rating" value="4">4
+        <input type="radio" name="rating" value="5">5
+
+        <br><br>
+
+        <button>Update</button>
+    </form>
+</body>
+</html>

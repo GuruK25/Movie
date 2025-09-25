@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Movie</title>
+</head>
+<body>
+    <div align="center">
+        <h1>Add Movies</h1>
+        <br><br>
+
+        <form action="/insert" method="post">
+            <input type="text" name="name" placeholder="Enter the movie name"><br><br>
+            <input type="text" name="description" placeholder="Movie description"><br><br>
+            <input type="text" name="trailerLink" placeholder="Movie Trailer"><br><br>
+            <input type="text" name="imageLink" placeholder="Movie image"><br><br>
+
+            rating:
+                <input type="radio" name="rating" value="1">1
+                <input type="radio" name="rating" value="2">2
+                <input type="radio" name="rating" value="3">3
+                <input type="radio" name="rating" value="4">4
+                <input type="radio" name="rating" value="5">5
+
+            <br><br>
+
+            <button>Add</button>
+        </form>
+
+        
+    </div>
+
+
+
+
+</body>
+</html>
